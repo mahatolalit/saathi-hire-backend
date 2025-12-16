@@ -1,0 +1,44 @@
+{
+    "projectId": "692a7b56001879b8e162",
+    "projectName": "SaathiConnect",
+    "functions": [
+        {
+            "$id": "notify_workers",
+            "name": "notify_workers",
+            "runtime": "node-18.0",
+            "path": "functions/notify_workers",
+            "entrypoint": "src/main.js",
+            "ignore": [
+                "node_modules",
+                ".gitignore",
+                "package-lock.json",
+                ".npm"
+            ],
+            "execute": [],
+            "events": [
+                "databases.saathi-db.collections.jobs.documents.create"
+            ],
+            "schedule": "",
+            "timeout": 15
+        },
+        {
+            "$id": "secure_api",
+            "name": "secure_api",
+            "runtime": "node-18.0",
+            "path": "functions/secure_api",
+            "entrypoint": "src/main.js",
+            "ignore": [
+                "node_modules",
+                ".gitignore",
+                "package-lock.json",
+                ".npm"
+            ],
+            "execute": [
+                "any"
+            ],
+            "events": [],
+            "schedule": "",
+            "timeout": 15
+        }
+    ]
+}
